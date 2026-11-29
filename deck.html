@@ -145,6 +145,7 @@
                     <a href="#sezione-note" class="text-inaraMuted hover:text-uladOrange transition py-7">Note & Promemoria</a>
                     <a href="#sezione-missioni" class="text-inaraMuted hover:text-uladOrange transition py-7">Missioni [ULAD]</a>
                     <a href="#sezione-spedizioni" class="text-inaraMuted hover:text-uladOrange transition py-7">Spedizioni &amp; Exo</a>
+                    <a href="#sezione-ingegneria" class="text-inaraMuted hover:text-uladOrange transition py-7">Calcolatore Ingegneria</a>
                     <a href="#sezione-tool" class="text-inaraMuted hover:text-uladOrange transition py-7">Suite Strumenti ED</a>
                 </nav>
 
@@ -181,6 +182,7 @@
             <a href="#sezione-note" class="block px-3 py-2 rounded text-inaraText hover:bg-inaraPanelHover">Note & Promemoria</a>
             <a href="#sezione-missioni" class="block px-3 py-2 rounded text-inaraText hover:bg-inaraPanelHover">Missioni [ULAD]</a>
             <a href="#sezione-spedizioni" class="block px-3 py-2 rounded text-inaraText hover:bg-inaraPanelHover">Spedizioni &amp; Exo</a>
+            <a href="#sezione-ingegneria" class="block px-3 py-2 rounded text-inaraText hover:bg-inaraPanelHover">Calcolatore Ingegneria</a>
             <a href="#sezione-tool" class="block px-3 py-2 rounded text-inaraText hover:bg-inaraPanelHover">Suite Strumenti ED</a>
             <a id="generator-hub-link-mobile" href="generator-hub.html" class="hidden block px-3 py-2 rounded bg-uladOrangeDim text-uladOrange font-semibold">
                 <i class="fa-solid fa-sliders mr-1.5"></i> Generator Hub
@@ -739,7 +741,195 @@
             </div>
         </section>
 
-        <!-- SEZIONE 04: SUITE STRUMENTI ELITE DANGEROUS -->
+        <!-- SEZIONE 04: CALCOLATORE MATERIALI INGEGNERIA (NAVI & ODYSSEY) -->
+        <section id="sezione-ingegneria" class="space-y-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-inaraBorder pb-4 gap-3">
+                <div>
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="h-px w-8 bg-uladOrange"></span>
+                        <span class="font-mono text-xs text-uladOrange uppercase tracking-widest">04 // Pianificazione Blueprint &amp; Risorse</span>
+                    </div>
+                    <h2 class="font-hud text-2xl sm:text-3xl font-bold text-white">CALCOLATORE MATERIALI INGEGNERIZZAZIONE</h2>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+                    <button type="button" id="eng-reset-btn" class="px-3 py-1.5 rounded bg-red-950/40 hover:bg-red-900/60 border border-red-500/40 text-red-300 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-rotate-left"></i> Azzera Lista
+                    </button>
+                </div>
+            </div>
+
+            <!-- SELETTORE MODALITÀ: NAVI VS TUTE & ARMI -->
+            <div class="flex flex-wrap gap-2">
+                <button type="button" data-eng-tab="SHIP" class="eng-tab-btn px-4 py-2 rounded bg-uladOrange text-inaraBg font-hud font-bold text-xs tracking-wider uppercase transition flex items-center gap-2">
+                    <i class="fa-solid fa-shuttle-space"></i> Moduli Nave (Horizons / Odyssey)
+                </button>
+                <button type="button" data-eng-tab="ODYSSEY" class="eng-tab-btn px-4 py-2 rounded bg-inaraPanel border border-inaraBorder text-inaraText hover:text-white font-hud text-xs tracking-wider uppercase transition flex items-center gap-2">
+                    <i class="fa-solid fa-person-rifle"></i> Tute &amp; Armi a Mano (Odyssey)
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- CONFIGURATORE BLUEPRINT (5 col) -->
+                <div class="lg:col-span-5 tactical-card tactical-corner rounded p-6 space-y-5">
+                    <!-- PANNELLO NAVE -->
+                    <div id="eng-panel-ship" class="space-y-4">
+                        <div class="flex items-center justify-between border-b border-inaraBorder pb-3">
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-gears text-uladOrange"></i>
+                                <h3 class="font-hud text-base font-bold text-white uppercase tracking-wider">Aggiungi Modulo Nave</h3>
+                            </div>
+                            <span class="font-mono text-[11px] text-uladOrange">MULTI-MODULO</span>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">Categoria Modulo</label>
+                            <select id="eng-ship-category" class="w-full px-3 py-2.5 rounded bg-inaraBg border border-inaraBorder focus:border-uladOrange focus:outline-none text-xs font-mono text-inaraText"></select>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">Modifica / Blueprint</label>
+                            <select id="eng-ship-blueprint" class="w-full px-3 py-2.5 rounded bg-inaraBg border border-inaraBorder focus:border-uladOrange focus:outline-none text-xs font-mono text-inaraText"></select>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <div>
+                                <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">Da Grado</label>
+                                <select id="eng-ship-from" class="w-full px-3 py-2 rounded bg-inaraBg border border-inaraBorder focus:border-uladOrange focus:outline-none text-xs font-mono text-white">
+                                    <option value="1" selected>Grado 1 (Inizio)</option>
+                                    <option value="2">Grado 2</option>
+                                    <option value="3">Grado 3</option>
+                                    <option value="4">Grado 4</option>
+                                    <option value="5">Grado 5</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">A Grado</label>
+                                <select id="eng-ship-to" class="w-full px-3 py-2 rounded bg-inaraBg border border-inaraBorder focus:border-uladOrange focus:outline-none text-xs font-mono text-white">
+                                    <option value="1">Grado 1</option>
+                                    <option value="2">Grado 2</option>
+                                    <option value="3">Grado 3</option>
+                                    <option value="4">Grado 4</option>
+                                    <option value="5" selected>Grado 5 (Max)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">N° Moduli</label>
+                                <input
+                                    id="eng-ship-qty"
+                                    type="number"
+                                    min="1"
+                                    max="32"
+                                    value="1"
+                                    class="w-full px-3 py-2 rounded bg-inaraBg border border-uladOrange/60 focus:border-uladOrange focus:outline-none text-xs font-mono font-bold text-uladOrange"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">Roll per Grado (Stima)</label>
+                                <select id="eng-ship-rolls" class="w-full px-3 py-2 rounded bg-inaraBg border border-inaraBorder focus:border-uladOrange focus:outline-none text-xs font-mono text-inaraText">
+                                    <option value="std" selected>Standard (1-2-3-4-5 roll)</option>
+                                    <option value="safe">Sicuro / Rep Bassa (2-3-4-5-7)</option>
+                                    <option value="min">Minimo 1 roll/grado (1-1-1-1-1)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">Effetto Sperimentale</label>
+                                <select id="eng-ship-exp" class="w-full px-3 py-2 rounded bg-inaraBg border border-inaraBorder focus:border-uladOrange focus:outline-none text-xs font-mono text-inaraText"></select>
+                            </div>
+                        </div>
+
+                        <p class="text-[11px] font-mono text-inaraMuted leading-relaxed">
+                            <i class="fa-solid fa-circle-info text-uladOrange mr-1"></i>I materiali del blueprint ed eventuale effetto sperimentale vengono moltiplicati automaticamente per il <strong class="text-white">numero di moduli</strong> indicato (es. 3 Shield Booster = materiale ×3).
+                        </p>
+
+                        <button type="button" id="eng-add-ship-btn" class="w-full py-2.5 rounded bg-uladOrange hover:bg-uladAmber text-inaraBg font-hud font-bold text-xs tracking-wider transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-plus-circle"></i> AGGIUNGI MODULO/I AL CALCOLO
+                        </button>
+                    </div>
+
+                    <!-- PANNELLO ODYSSEY (TUTE & ARMI) -->
+                    <div id="eng-panel-odyssey" class="hidden space-y-4">
+                        <div class="flex items-center justify-between border-b border-inaraBorder pb-3">
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-user-astronaut text-uladOrange"></i>
+                                <h3 class="font-hud text-base font-bold text-white uppercase tracking-wider">Tute &amp; Armi Odyssey</h3>
+                            </div>
+                            <span class="font-mono text-[11px] text-uladOrange">PIONEER SUPPLIES</span>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">Equipaggiamento</label>
+                            <select id="eng-ody-category" class="w-full px-3 py-2.5 rounded bg-inaraBg border border-inaraBorder focus:border-uladOrange focus:outline-none text-xs font-mono text-inaraText">
+                                <option value="SUIT_UPGRADE">Potenziamento Grado Tuta (G1 → G5)</option>
+                                <option value="SUIT_MOD">Modifica / Slot Tuta (Maverick / Dominator / Artemis)</option>
+                                <option value="WEAPON_UPGRADE">Potenziamento Grado Arma (G1 → G5)</option>
+                                <option value="WEAPON_MOD">Modifica / Slot Arma a Mano</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">Modifica / Potenziamento Specifico</label>
+                            <select id="eng-ody-blueprint" class="w-full px-3 py-2.5 rounded bg-inaraBg border border-inaraBorder focus:border-uladOrange focus:outline-none text-xs font-mono text-inaraText"></select>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-mono text-inaraMuted uppercase mb-1">Quantità Tute / Armi</label>
+                            <input
+                                id="eng-ody-qty"
+                                type="number"
+                                min="1"
+                                max="20"
+                                value="1"
+                                class="w-full px-3 py-2 rounded bg-inaraBg border border-uladOrange/60 focus:border-uladOrange focus:outline-none text-xs font-mono font-bold text-uladOrange"
+                            >
+                        </div>
+
+                        <p class="text-[11px] font-mono text-inaraMuted leading-relaxed">
+                            <i class="fa-solid fa-circle-info text-uladOrange mr-1"></i>Calcola esattamente Beni (Goods), Risorse (Assets) e Dati (Data) richiesti da Pioneer Supplies e dagli ingegneri Odyssey.
+                        </p>
+
+                        <button type="button" id="eng-add-ody-btn" class="w-full py-2.5 rounded bg-uladOrange hover:bg-uladAmber text-inaraBg font-hud font-bold text-xs tracking-wider transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-plus-circle"></i> AGGIUNGI EQUIPAGGIAMENTO AL CALCOLO
+                        </button>
+                    </div>
+                </div>
+
+                <!-- RIEPILOGO PROGETTI & TOTALE MATERIALI NECESSARI (7 col) -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- LISTA PROGETTI INSERITI -->
+                    <div class="tactical-card rounded p-5 space-y-3">
+                        <div class="flex items-center justify-between border-b border-inaraBorder pb-2.5">
+                            <span class="font-hud text-sm font-bold text-white uppercase tracking-wider">
+                                <i class="fa-solid fa-layer-group text-uladOrange mr-1.5"></i>Moduli &amp; Equipaggiamento Selezionati
+                            </span>
+                            <span id="eng-build-count" class="font-mono text-xs text-uladOrange">0 ELEMENTI</span>
+                        </div>
+                        <div id="eng-build-list" class="space-y-2 max-h-60 overflow-y-auto pr-1"></div>
+                    </div>
+
+                    <!-- TOTALE MATERIALI AGGREGATI -->
+                    <div class="tactical-card tactical-corner rounded p-6 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-inaraBorder pb-3">
+                            <div>
+                                <h3 class="font-hud text-base font-bold text-white uppercase tracking-wider">
+                                    <i class="fa-solid fa-boxes-stacked text-uladOrange mr-1.5"></i>Totale Materiali Necessari
+                                </h3>
+                                <p class="text-xs font-mono text-inaraMuted mt-0.5">Somma cumulativa già moltiplicata per il numero di moduli/armi selezionati</p>
+                            </div>
+                            <button type="button" id="eng-copy-btn" class="px-3 py-1.5 rounded bg-inaraBg hover:bg-inaraPanelHover border border-uladOrange/50 text-uladOrange font-hud text-[11px] tracking-wider uppercase transition flex items-center gap-1.5">
+                                <i class="fa-regular fa-copy"></i> Copia Lista
+                            </button>
+                        </div>
+
+                        <div id="eng-materials-summary" class="space-y-4"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEZIONE 05: SUITE STRUMENTI ELITE DANGEROUS -->
         <section id="sezione-tool" class="space-y-8">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-inaraBorder pb-4 gap-3">
                 <div>
@@ -1977,6 +2167,710 @@ function usernameToAuthEmail(username) {
         document.getElementById('mobile-menu-btn').addEventListener('click', () => {
             document.getElementById('mobile-menu').classList.toggle('hidden');
         });
+
+
+        // ============================================================================
+        // CALCOLATORE MATERIALI INGEGNERIZZAZIONE (NAVI & ODYSSEY)
+        // ============================================================================
+        const ENG_ROLL_PROFILES = {
+            std: { 1: 1, 2: 2, 3: 3, 4: 4, 5: 5 },
+            safe: { 1: 2, 2: 3, 3: 4, 4: 5, 5: 7 },
+            min: { 1: 1, 2: 1, 3: 1, 4: 1, 5: 1 }
+        };
+
+        const SHIP_BLUEPRINTS_DB = {
+            'Frame Shift Drive (FSD)': [
+                {
+                    id: 'fsd_range',
+                    name: 'Increased Range (Portata Aumentata)',
+                    grades: {
+                        1: [{ name: 'Atypical Disrupted Wake Echoes', cat: 'Encoded', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Atypical Disrupted Wake Echoes', cat: 'Encoded', grade: 'G1', qty: 1 }, { name: 'Chemical Processors', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Strange Wake Solutions', cat: 'Encoded', grade: 'G2', qty: 1 }, { name: 'Chemical Processors', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Phosphorus', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        4: [{ name: 'Eccentric Hyperspace Trajectories', cat: 'Encoded', grade: 'G4', qty: 1 }, { name: 'Chemical Distillery', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Manganese', cat: 'Raw', grade: 'G2', qty: 1 }],
+                        5: [{ name: 'Datamined Wake Exceptions', cat: 'Encoded', grade: 'G5', qty: 1 }, { name: 'Chemical Manipulators', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Arsenic', cat: 'Raw', grade: 'G2', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'mass_manager', name: 'Mass Manager (Consigliato)', mats: [{ name: 'Atypical Disrupted Wake Echoes', cat: 'Encoded', grade: 'G1', qty: 5 }, { name: 'Galvanising Alloys', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Eccentric Hyperspace Trajectories', cat: 'Encoded', grade: 'G4', qty: 1 }] },
+                        { id: 'deep_charge', name: 'Deep Charge', mats: [{ name: 'Atypical Disrupted Wake Echoes', cat: 'Encoded', grade: 'G1', qty: 5 }, { name: 'Chemical Processors', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Strange Wake Solutions', cat: 'Encoded', grade: 'G2', qty: 1 }] }
+                    ]
+                }
+            ],
+            'Shield Booster': [
+                {
+                    id: 'sb_heavy_duty',
+                    name: 'Heavy Duty (Rinforzato)',
+                    grades: {
+                        1: [{ name: 'Grid Resistors', cat: 'Manufactured', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Grid Resistors', cat: 'Manufactured', grade: 'G1', qty: 1 }, { name: 'Hybrid Capacitors', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Hybrid Capacitors', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Electrochemical Arrays', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Anomalous Bulk Scan Data', cat: 'Encoded', grade: 'G1', qty: 1 }],
+                        4: [{ name: 'Electrochemical Arrays', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Unidentified Scan Archives', cat: 'Encoded', grade: 'G2', qty: 1 }],
+                        5: [{ name: 'Military Supercapacitors', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Classified Scan Databanks', cat: 'Encoded', grade: 'G3', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'super_capacitors', name: 'Super Capacitors', mats: [{ name: 'Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'High Density Composites', cat: 'Manufactured', grade: 'G3', qty: 3 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }] },
+                        { id: 'thermo_block', name: 'Thermo Block', mats: [{ name: 'Tempered Alloys', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Heat Dispersion Plate', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Heat Exchangers', cat: 'Manufactured', grade: 'G3', qty: 1 }] },
+                        { id: 'flow_control', name: 'Flow Control', mats: [{ name: 'Crystal Shards', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Flawed Focus Crystals', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Focus Crystals', cat: 'Manufactured', grade: 'G3', qty: 1 }] }
+                    ]
+                },
+                {
+                    id: 'sb_resistance',
+                    name: 'Resistance Augmented (Resistenze Aumentate)',
+                    grades: {
+                        1: [{ name: 'Phosphorus', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Phosphorus', cat: 'Raw', grade: 'G1', qty: 1 }, { name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Conductive Ceramics', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Distorted Shield Cycle Recordings', cat: 'Encoded', grade: 'G1', qty: 1 }],
+                        4: [{ name: 'Conductive Ceramics', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Conductive Polymers', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Inconsistent Shield Soak Analysis', cat: 'Encoded', grade: 'G2', qty: 1 }],
+                        5: [{ name: 'Pharmaceutical Isolators', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Conductive Polymers', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Untypical Shield Scans', cat: 'Encoded', grade: 'G3', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'super_capacitors', name: 'Super Capacitors', mats: [{ name: 'Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'High Density Composites', cat: 'Manufactured', grade: 'G3', qty: 3 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }] },
+                        { id: 'thermo_block', name: 'Thermo Block', mats: [{ name: 'Tempered Alloys', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Heat Dispersion Plate', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Heat Exchangers', cat: 'Manufactured', grade: 'G3', qty: 1 }] }
+                    ]
+                },
+                {
+                    id: 'sb_thermal',
+                    name: 'Thermal Resistant (Resistenza Termica)',
+                    grades: {
+                        1: [{ name: 'Tempered Alloys', cat: 'Manufactured', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Tempered Alloys', cat: 'Manufactured', grade: 'G1', qty: 1 }, { name: 'Heat Resistant Ceramics', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Heat Resistant Ceramics', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Precipitated Alloys', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Distorted Shield Cycle Recordings', cat: 'Encoded', grade: 'G1', qty: 1 }],
+                        4: [{ name: 'Precipitated Alloys', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Thermic Alloys', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Inconsistent Shield Soak Analysis', cat: 'Encoded', grade: 'G2', qty: 1 }],
+                        5: [{ name: 'Military Grade Alloys', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Thermic Alloys', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Untypical Shield Scans', cat: 'Encoded', grade: 'G3', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'thermo_block', name: 'Thermo Block', mats: [{ name: 'Tempered Alloys', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Heat Dispersion Plate', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Heat Exchangers', cat: 'Manufactured', grade: 'G3', qty: 1 }] },
+                        { id: 'super_capacitors', name: 'Super Capacitors', mats: [{ name: 'Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'High Density Composites', cat: 'Manufactured', grade: 'G3', qty: 3 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }] }
+                    ]
+                }
+            ],
+            'Thrusters (Propulsori)': [
+                {
+                    id: 'thr_dirty',
+                    name: 'Dirty Drive Tuning (Propulsione Potenziata)',
+                    grades: {
+                        1: [{ name: 'Specialised Legacy Firmware', cat: 'Encoded', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Specialised Legacy Firmware', cat: 'Encoded', grade: 'G1', qty: 1 }, { name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Mechanical Equipment', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Electrochemical Arrays', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Chromium', cat: 'Raw', grade: 'G2', qty: 1 }],
+                        4: [{ name: 'Mechanical Components', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Selenium', cat: 'Raw', grade: 'G4', qty: 1 }],
+                        5: [{ name: 'Pharmaceutical Isolators', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Configurable Components', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Cadmium', cat: 'Raw', grade: 'G3', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'drag_drives', name: 'Drag Drives (Consigliato)', mats: [{ name: 'Worn Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Mechanical Equipment', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Configurable Components', cat: 'Manufactured', grade: 'G4', qty: 1 }] },
+                        { id: 'drive_distributors', name: 'Drive Distributors', mats: [{ name: 'Carbon', cat: 'Raw', grade: 'G1', qty: 5 }, { name: 'Vanadium', cat: 'Raw', grade: 'G2', qty: 3 }, { name: 'Niobium', cat: 'Raw', grade: 'G3', qty: 1 }] }
+                    ]
+                },
+                {
+                    id: 'thr_clean',
+                    name: 'Clean Drive Tuning (Propulsione Fredda)',
+                    grades: {
+                        1: [{ name: 'Sulphur', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Sulphur', cat: 'Raw', grade: 'G1', qty: 1 }, { name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Heat Dispersion Plate', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Unidentified Scan Archives', cat: 'Encoded', grade: 'G2', qty: 1 }],
+                        4: [{ name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Heat Exchangers', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Classified Scan Databanks', cat: 'Encoded', grade: 'G3', qty: 1 }],
+                        5: [{ name: 'Improvised Components', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Compact Composites', cat: 'Manufactured', grade: 'G1', qty: 1 }, { name: 'Divergent Scan Data', cat: 'Encoded', grade: 'G4', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'thermal_spread', name: 'Thermal Spread', mats: [{ name: 'Iron', cat: 'Raw', grade: 'G1', qty: 5 }, { name: 'Germanium', cat: 'Raw', grade: 'G2', qty: 3 }, { name: 'Tungsten', cat: 'Raw', grade: 'G3', qty: 1 }] },
+                        { id: 'drag_drives', name: 'Drag Drives', mats: [{ name: 'Worn Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Mechanical Equipment', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Configurable Components', cat: 'Manufactured', grade: 'G4', qty: 1 }] }
+                    ]
+                }
+            ],
+            'Power Distributor': [
+                {
+                    id: 'pd_charge_enhanced',
+                    name: 'Charge Enhanced (Ricarica Potenziata)',
+                    grades: {
+                        1: [{ name: 'Specialised Legacy Firmware', cat: 'Encoded', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Modified Consumer Firmware', cat: 'Encoded', grade: 'G2', qty: 1 }, { name: 'Grid Resistors', cat: 'Manufactured', grade: 'G1', qty: 1 }],
+                        3: [{ name: 'Cracked Industrial Firmware', cat: 'Encoded', grade: 'G3', qty: 1 }, { name: 'Hybrid Capacitors', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Sulphur', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        4: [{ name: 'Security Firmware Patch', cat: 'Encoded', grade: 'G4', qty: 1 }, { name: 'Electrochemical Arrays', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Chromium', cat: 'Raw', grade: 'G2', qty: 1 }],
+                        5: [{ name: 'Modified Embedded Firmware', cat: 'Encoded', grade: 'G5', qty: 1 }, { name: 'Exquisite Focus Crystals', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Cadmium', cat: 'Raw', grade: 'G3', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'super_conduits', name: 'Super Conduits (Consigliato)', mats: [{ name: 'Grid Resistors', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Hybrid Capacitors', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Electrochemical Arrays', cat: 'Manufactured', grade: 'G3', qty: 1 }] },
+                        { id: 'cluster_capacitors', name: 'Cluster Capacitors', mats: [{ name: 'Grid Resistors', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Hybrid Capacitors', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }] }
+                    ]
+                }
+            ],
+            'Power Plant': [
+                {
+                    id: 'pp_armoured',
+                    name: 'Armoured (Corazzata + Efficienza)',
+                    grades: {
+                        1: [{ name: 'Worn Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Worn Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 1 }, { name: 'Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 1 }],
+                        3: [{ name: 'Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 1 }, { name: 'High Density Composites', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Carbon', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        4: [{ name: 'High Density Composites', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Proprietary Composites', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Vanadium', cat: 'Raw', grade: 'G2', qty: 1 }],
+                        5: [{ name: 'Core Dynamics Composites', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Proprietary Composites', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Molybdenum', cat: 'Raw', grade: 'G3', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'thermal_spread', name: 'Thermal Spread', mats: [{ name: 'Iron', cat: 'Raw', grade: 'G1', qty: 5 }, { name: 'Germanium', cat: 'Raw', grade: 'G2', qty: 3 }, { name: 'Tungsten', cat: 'Raw', grade: 'G3', qty: 1 }] },
+                        { id: 'monstered', name: 'Monstered', mats: [{ name: 'Basic Conductors', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Conductive Polymers', cat: 'Manufactured', grade: 'G4', qty: 1 }] }
+                    ]
+                },
+                {
+                    id: 'pp_overcharged',
+                    name: 'Overcharged (Sovralimentata)',
+                    grades: {
+                        1: [{ name: 'Sulphur', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Sulphur', cat: 'Raw', grade: 'G1', qty: 1 }, { name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Conductive Ceramics', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Selenium', cat: 'Raw', grade: 'G4', qty: 1 }],
+                        4: [{ name: 'Conductive Ceramics', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Conductive Polymers', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Cadmium', cat: 'Raw', grade: 'G3', qty: 1 }],
+                        5: [{ name: 'Proto Radiolic Alloys', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Conductive Polymers', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Tellurium', cat: 'Raw', grade: 'G4', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'thermal_spread', name: 'Thermal Spread', mats: [{ name: 'Iron', cat: 'Raw', grade: 'G1', qty: 5 }, { name: 'Germanium', cat: 'Raw', grade: 'G2', qty: 3 }, { name: 'Tungsten', cat: 'Raw', grade: 'G3', qty: 1 }] },
+                        { id: 'monstered', name: 'Monstered', mats: [{ name: 'Basic Conductors', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Conductive Polymers', cat: 'Manufactured', grade: 'G4', qty: 1 }] }
+                    ]
+                }
+            ],
+            'Shield Generator': [
+                {
+                    id: 'sg_reinforced',
+                    name: 'Reinforced (Scudo Rinforzato)',
+                    grades: {
+                        1: [{ name: 'Phosphorus', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Phosphorus', cat: 'Raw', grade: 'G1', qty: 1 }, { name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Mechanical Components', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Distorted Shield Cycle Recordings', cat: 'Encoded', grade: 'G1', qty: 1 }],
+                        4: [{ name: 'Mechanical Components', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Configurable Components', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Inconsistent Shield Soak Analysis', cat: 'Encoded', grade: 'G2', qty: 1 }],
+                        5: [{ name: 'Imperial Shielding', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Configurable Components', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Untypical Shield Scans', cat: 'Encoded', grade: 'G3', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'hi_cap', name: 'Hi-Cap', mats: [{ name: 'Grid Resistors', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Hybrid Capacitors', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }] },
+                        { id: 'fast_charge', name: 'Fast Charge', mats: [{ name: 'Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Shielding Sensors', cat: 'Manufactured', grade: 'G3', qty: 3 }, { name: 'Compound Shielding', cat: 'Manufactured', grade: 'G4', qty: 1 }] }
+                    ]
+                },
+                {
+                    id: 'sg_thermal',
+                    name: 'Thermal Resistant (Bi-Weave / Termico)',
+                    grades: {
+                        1: [{ name: 'Tempered Alloys', cat: 'Manufactured', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Tempered Alloys', cat: 'Manufactured', grade: 'G1', qty: 1 }, { name: 'Heat Resistant Ceramics', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Heat Resistant Ceramics', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Precipitated Alloys', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Distorted Shield Cycle Recordings', cat: 'Encoded', grade: 'G1', qty: 1 }],
+                        4: [{ name: 'Precipitated Alloys', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Thermic Alloys', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Inconsistent Shield Soak Analysis', cat: 'Encoded', grade: 'G2', qty: 1 }],
+                        5: [{ name: 'Military Grade Alloys', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Thermic Alloys', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Untypical Shield Scans', cat: 'Encoded', grade: 'G3', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'fast_charge', name: 'Fast Charge (Consigliato Bi-Weave)', mats: [{ name: 'Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Shielding Sensors', cat: 'Manufactured', grade: 'G3', qty: 3 }, { name: 'Compound Shielding', cat: 'Manufactured', grade: 'G4', qty: 1 }] },
+                        { id: 'lo_draw', name: 'Lo-Draw', mats: [{ name: 'Crystal Shards', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Flawed Focus Crystals', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Focus Crystals', cat: 'Manufactured', grade: 'G3', qty: 1 }] }
+                    ]
+                }
+            ],
+            'Armour & Hull Reinforcement': [
+                {
+                    id: 'hull_heavy_duty',
+                    name: 'Heavy Duty (Scafo / HRP Rinforzato)',
+                    grades: {
+                        1: [{ name: 'Iron', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Carbon', cat: 'Raw', grade: 'G1', qty: 1 }, { name: 'Shield Emitters', cat: 'Manufactured', grade: 'G1', qty: 1 }],
+                        3: [{ name: 'Lead', cat: 'Raw', grade: 'G1', qty: 1 }, { name: 'High Density Composites', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Shielding Sensors', cat: 'Manufactured', grade: 'G3', qty: 1 }],
+                        4: [{ name: 'Tungsten', cat: 'Raw', grade: 'G3', qty: 1 }, { name: 'Proprietary Composites', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Compound Shielding', cat: 'Manufactured', grade: 'G4', qty: 1 }],
+                        5: [{ name: 'Core Dynamics Composites', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Proprietary Composites', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Ruthenium', cat: 'Raw', grade: 'G4', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'deep_plating', name: 'Deep Plating (Consigliato)', mats: [{ name: 'Tempered Alloys', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Heat Resistant Ceramics', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Precipitated Alloys', cat: 'Manufactured', grade: 'G3', qty: 1 }] },
+                        { id: 'layered_plating', name: 'Layered Plating', mats: [{ name: 'Salvaged Alloys', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Galvanising Alloys', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Phase Alloys', cat: 'Manufactured', grade: 'G3', qty: 1 }] }
+                    ]
+                }
+            ],
+            'Armi Nave (Multi-Cannon / Laser / Rail)': [
+                {
+                    id: 'wep_overcharged',
+                    name: 'Overcharged (Multi-Cannon / Armi Cinetiche)',
+                    grades: {
+                        1: [{ name: 'Nickel', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Nickel', cat: 'Raw', grade: 'G1', qty: 1 }, { name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }],
+                        3: [{ name: 'Conductive Components', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Electrochemical Arrays', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Zinc', cat: 'Raw', grade: 'G2', qty: 1 }],
+                        4: [{ name: 'Electrochemical Arrays', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Zirconium', cat: 'Raw', grade: 'G2', qty: 1 }],
+                        5: [{ name: 'Modified Embedded Firmware', cat: 'Encoded', grade: 'G5', qty: 1 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Technetium', cat: 'Raw', grade: 'G4', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'incendiary', name: 'Incendiary Rounds', mats: [{ name: 'Phosphorus', cat: 'Raw', grade: 'G1', qty: 5 }, { name: 'Heat Dispersion Plate', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Thermic Alloys', cat: 'Manufactured', grade: 'G4', qty: 1 }] },
+                        { id: 'corrosive', name: 'Corrosive Shell (1 per build)', mats: [{ name: 'Iron', cat: 'Raw', grade: 'G1', qty: 5 }, { name: 'Chemical Storage Units', cat: 'Manufactured', grade: 'G1', qty: 3 }, { name: 'Arsenic', cat: 'Raw', grade: 'G2', qty: 1 }] },
+                        { id: 'autoloader', name: 'Auto Loader', mats: [{ name: 'Mechanical Scrap', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Mechanical Equipment', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Mechanical Components', cat: 'Manufactured', grade: 'G3', qty: 1 }] }
+                    ]
+                },
+                {
+                    id: 'wep_efficient',
+                    name: 'Efficient Weapon (Beam / Pulse / Burst Laser)',
+                    grades: {
+                        1: [{ name: 'Sulphur', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Heat Dispersion Plate', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Basic Conductors', cat: 'Manufactured', grade: 'G1', qty: 1 }],
+                        3: [{ name: 'Heat Exchangers', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Chromium', cat: 'Raw', grade: 'G2', qty: 1 }, { name: 'Focus Crystals', cat: 'Manufactured', grade: 'G3', qty: 1 }],
+                        4: [{ name: 'Heat Vanes', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Selenium', cat: 'Raw', grade: 'G4', qty: 1 }, { name: 'Refined Focus Crystals', cat: 'Manufactured', grade: 'G4', qty: 1 }],
+                        5: [{ name: 'Proto Heat Radiators', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Cadmium', cat: 'Raw', grade: 'G3', qty: 1 }, { name: 'Exquisite Focus Crystals', cat: 'Manufactured', grade: 'G5', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'thermal_vent', name: 'Thermal Vent (Beam Laser)', mats: [{ name: 'Heat Conduction Wiring', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Heat Dispersion Plate', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Heat Vanes', cat: 'Manufactured', grade: 'G4', qty: 1 }] },
+                        { id: 'oversized', name: 'Oversized (+3% Danno)', mats: [{ name: 'Mechanical Scrap', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Phase Alloys', cat: 'Manufactured', grade: 'G3', qty: 3 }, { name: 'Proto Light Alloys', cat: 'Manufactured', grade: 'G4', qty: 1 }] }
+                    ]
+                },
+                {
+                    id: 'wep_long_range',
+                    name: 'Long Range (Railgun / Laser Gittata Lunga)',
+                    grades: {
+                        1: [{ name: 'Sulphur', cat: 'Raw', grade: 'G1', qty: 1 }],
+                        2: [{ name: 'Modified Consumer Firmware', cat: 'Encoded', grade: 'G2', qty: 1 }, { name: 'Grid Resistors', cat: 'Manufactured', grade: 'G1', qty: 1 }],
+                        3: [{ name: 'Focus Crystals', cat: 'Manufactured', grade: 'G3', qty: 1 }, { name: 'Hybrid Capacitors', cat: 'Manufactured', grade: 'G2', qty: 1 }, { name: 'Anomalous FSD Telemetry', cat: 'Encoded', grade: 'G2', qty: 1 }],
+                        4: [{ name: 'Refined Focus Crystals', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Polymer Capacitors', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Abnormal Compact Emissions Data', cat: 'Encoded', grade: 'G5', qty: 1 }],
+                        5: [{ name: 'Exquisite Focus Crystals', cat: 'Manufactured', grade: 'G5', qty: 1 }, { name: 'Bio-Mechanical Conduits', cat: 'Manufactured', grade: 'G4', qty: 1 }, { name: 'Abnormal Compact Emissions Data', cat: 'Encoded', grade: 'G5', qty: 1 }]
+                    },
+                    experimentals: [
+                        { id: 'none', name: 'Nessun effetto sperimentale', mats: [] },
+                        { id: 'super_penetrator', name: 'Super Penetrator (Railgun)', mats: [{ name: 'Salvaged Alloys', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Phase Alloys', cat: 'Manufactured', grade: 'G3', qty: 3 }, { name: 'Proto Light Alloys', cat: 'Manufactured', grade: 'G4', qty: 1 }] },
+                        { id: 'feedback_cascade', name: 'Feedback Cascade (Railgun)', mats: [{ name: 'Grid Resistors', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Hybrid Capacitors', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Electrochemical Arrays', cat: 'Manufactured', grade: 'G3', qty: 1 }] },
+                        { id: 'thermal_vent', name: 'Thermal Vent (Beam)', mats: [{ name: 'Heat Conduction Wiring', cat: 'Manufactured', grade: 'G1', qty: 5 }, { name: 'Heat Dispersion Plate', cat: 'Manufactured', grade: 'G2', qty: 3 }, { name: 'Heat Vanes', cat: 'Manufactured', grade: 'G4', qty: 1 }] }
+                    ]
+                }
+            ]
+        };
+
+        const ODYSSEY_BLUEPRINTS_DB = {
+            'SUIT_UPGRADE': [
+                {
+                    id: 'suit_g1_g5',
+                    name: 'Upgrade Completo Tuta: Grado 1 → Grado 5',
+                    mats: [
+                        { name: 'Manufacturing Instructions', cat: 'Odyssey Data', grade: 'Data', qty: 40 },
+                        { name: 'Carbon Fibre Plating', cat: 'Odyssey Assets', grade: 'Chemical', qty: 65 },
+                        { name: 'Titanium Plating', cat: 'Odyssey Assets', grade: 'Circuit', qty: 65 },
+                        { name: 'Graphene', cat: 'Odyssey Assets', grade: 'Tech', qty: 65 },
+                        { name: 'Aerogel', cat: 'Odyssey Assets', grade: 'Chemical', qty: 65 },
+                        { name: 'Suit Schematic', cat: 'Odyssey Goods', grade: 'Goods', qty: 25 },
+                        { name: 'Health Monitor', cat: 'Odyssey Goods', grade: 'Goods', qty: 25 },
+                        { name: 'Power Regulator', cat: 'Odyssey Goods', grade: 'Goods', qty: 16 }
+                    ]
+                },
+                {
+                    id: 'suit_g3_g5',
+                    name: 'Upgrade Tuta da Negozio: Grado 3 → Grado 5',
+                    mats: [
+                        { name: 'Manufacturing Instructions', cat: 'Odyssey Data', grade: 'Data', qty: 25 },
+                        { name: 'Carbon Fibre Plating', cat: 'Odyssey Assets', grade: 'Chemical', qty: 40 },
+                        { name: 'Titanium Plating', cat: 'Odyssey Assets', grade: 'Circuit', qty: 40 },
+                        { name: 'Graphene', cat: 'Odyssey Assets', grade: 'Tech', qty: 40 },
+                        { name: 'Aerogel', cat: 'Odyssey Assets', grade: 'Chemical', qty: 40 },
+                        { name: 'Suit Schematic', cat: 'Odyssey Goods', grade: 'Goods', qty: 15 },
+                        { name: 'Health Monitor', cat: 'Odyssey Goods', grade: 'Goods', qty: 15 },
+                        { name: 'Power Regulator', cat: 'Odyssey Goods', grade: 'Goods', qty: 10 }
+                    ]
+                }
+            ],
+            'SUIT_MOD': [
+                {
+                    id: 'suit_night_vision',
+                    name: 'Night Vision (Visione Notturna)',
+                    mats: [
+                        { name: 'Surveillance Equipment', cat: 'Odyssey Goods', grade: 'Goods', qty: 10 },
+                        { name: 'Radioactivity Data', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Noc Data', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Circuit Switch', cat: 'Odyssey Assets', grade: 'Circuit', qty: 10 },
+                        { name: 'Optical Lens', cat: 'Odyssey Assets', grade: 'Tech', qty: 10 }
+                    ]
+                },
+                {
+                    id: 'suit_extra_backpack',
+                    name: 'Extra Backpack Capacity (Zaino Potenziato)',
+                    mats: [
+                        { name: 'Weapon Inventory', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Chemical Inventory', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Digital Designs', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Memory Chip', cat: 'Odyssey Assets', grade: 'Circuit', qty: 10 },
+                        { name: 'Microelectrode', cat: 'Odyssey Assets', grade: 'Circuit', qty: 10 }
+                    ]
+                },
+                {
+                    id: 'suit_improved_battery',
+                    name: 'Improved Battery Capacity (Batteria Potenziata)',
+                    mats: [
+                        { name: 'Electrical Wiring', cat: 'Odyssey Assets', grade: 'Circuit', qty: 10 },
+                        { name: 'Microsupercapacitor', cat: 'Odyssey Assets', grade: 'Circuit', qty: 10 },
+                        { name: 'Reactor Output Review', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Maintenance Logs', cat: 'Odyssey Data', grade: 'Data', qty: 5 }
+                    ]
+                },
+                {
+                    id: 'suit_quieter_footsteps',
+                    name: 'Quieter Footsteps (Passi Silenziosi - Stealth)',
+                    mats: [
+                        { name: 'Tactical Plans', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Patrol Routes', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Microhydraulics', cat: 'Odyssey Assets', grade: 'Tech', qty: 10 },
+                        { name: 'Viscoelastic Polymer', cat: 'Odyssey Assets', grade: 'Chemical', qty: 10 }
+                    ]
+                },
+                {
+                    id: 'suit_sprint_assist',
+                    name: 'Improved Jump Assist / Enhanced Tracking',
+                    mats: [
+                        { name: 'Topographical Surveys', cat: 'Odyssey Data', grade: 'Data', qty: 10 },
+                        { name: 'Motor', cat: 'Odyssey Assets', grade: 'Tech', qty: 10 },
+                        { name: 'Encrypted Memory', cat: 'Odyssey Assets', grade: 'Circuit', qty: 10 }
+                    ]
+                }
+            ],
+            'WEAPON_UPGRADE': [
+                {
+                    id: 'wep_ody_g1_g5',
+                    name: 'Upgrade Completo Arma: Grado 1 → Grado 5',
+                    mats: [
+                        { name: 'Manufacturing Instructions', cat: 'Odyssey Data', grade: 'Data', qty: 40 },
+                        { name: 'Weapon Schematic', cat: 'Odyssey Goods', grade: 'Goods', qty: 25 },
+                        { name: 'Ionised Gas', cat: 'Odyssey Goods', grade: 'Goods', qty: 25 },
+                        { name: 'Compression-Liquefied Gas', cat: 'Odyssey Goods', grade: 'Goods', qty: 16 },
+                        { name: 'Tungsten Carbide', cat: 'Odyssey Assets', grade: 'Tech', qty: 65 },
+                        { name: 'Weapon Component', cat: 'Odyssey Assets', grade: 'Tech', qty: 65 },
+                        { name: 'Microelectrode', cat: 'Odyssey Assets', grade: 'Circuit', qty: 65 },
+                        { name: 'Optical Fibre', cat: 'Odyssey Assets', grade: 'Tech', qty: 65 }
+                    ]
+                },
+                {
+                    id: 'wep_ody_g3_g5',
+                    name: 'Upgrade Arma da Negozio: Grado 3 → Grado 5',
+                    mats: [
+                        { name: 'Manufacturing Instructions', cat: 'Odyssey Data', grade: 'Data', qty: 25 },
+                        { name: 'Weapon Schematic', cat: 'Odyssey Goods', grade: 'Goods', qty: 15 },
+                        { name: 'Ionised Gas', cat: 'Odyssey Goods', grade: 'Goods', qty: 15 },
+                        { name: 'Compression-Liquefied Gas', cat: 'Odyssey Goods', grade: 'Goods', qty: 10 },
+                        { name: 'Tungsten Carbide', cat: 'Odyssey Assets', grade: 'Tech', qty: 40 },
+                        { name: 'Weapon Component', cat: 'Odyssey Assets', grade: 'Tech', qty: 40 },
+                        { name: 'Microelectrode', cat: 'Odyssey Assets', grade: 'Circuit', qty: 40 },
+                        { name: 'Optical Fibre', cat: 'Odyssey Assets', grade: 'Tech', qty: 40 }
+                    ]
+                }
+            ],
+            'WEAPON_MOD': [
+                {
+                    id: 'wep_audio_masking',
+                    name: 'Audio Masking (Silenziatore Esterno)',
+                    mats: [
+                        { name: 'Audio Logs', cat: 'Odyssey Data', grade: 'Data', qty: 10 },
+                        { name: 'Vessel Register', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Scrambler', cat: 'Odyssey Assets', grade: 'Circuit', qty: 10 },
+                        { name: 'Transmitter', cat: 'Odyssey Assets', grade: 'Circuit', qty: 10 }
+                    ]
+                },
+                {
+                    id: 'wep_noise_suppressor',
+                    name: 'Noise Suppressor (Silenziatore Interni)',
+                    mats: [
+                        { name: 'Atmospheric Data', cat: 'Odyssey Data', grade: 'Data', qty: 10 },
+                        { name: 'Mining Analytics', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Viscoelastic Polymer', cat: 'Odyssey Assets', grade: 'Chemical', qty: 10 },
+                        { name: 'Aerogel', cat: 'Odyssey Assets', grade: 'Chemical', qty: 10 }
+                    ]
+                },
+                {
+                    id: 'wep_scope',
+                    name: 'Scope (Ottica / Mirino Ingrandimento)',
+                    mats: [
+                        { name: 'Spectral Analysis Data', cat: 'Odyssey Data', grade: 'Data', qty: 10 },
+                        { name: 'Biometric Data', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Optical Lens', cat: 'Odyssey Assets', grade: 'Tech', qty: 10 },
+                        { name: 'Optical Fibre', cat: 'Odyssey Assets', grade: 'Tech', qty: 10 }
+                    ]
+                },
+                {
+                    id: 'wep_mag_size',
+                    name: 'Magazine Size (Caricatore Maggiorato)',
+                    mats: [
+                        { name: 'Weapon Test Data', cat: 'Odyssey Data', grade: 'Data', qty: 10 },
+                        { name: 'Security Expenses', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Weapon Component', cat: 'Odyssey Assets', grade: 'Tech', qty: 10 },
+                        { name: 'Tungsten Carbide', cat: 'Odyssey Assets', grade: 'Tech', qty: 10 }
+                    ]
+                },
+                {
+                    id: 'wep_faster_handling',
+                    name: 'Faster Handling / Reload Speed',
+                    mats: [
+                        { name: 'Operational Manual', cat: 'Odyssey Data', grade: 'Data', qty: 10 },
+                        { name: 'Combat Training Material', cat: 'Odyssey Data', grade: 'Data', qty: 5 },
+                        { name: 'Electromagnet', cat: 'Odyssey Assets', grade: 'Tech', qty: 10 },
+                        { name: 'Motor', cat: 'Odyssey Assets', grade: 'Tech', qty: 10 }
+                    ]
+                }
+            ]
+        };
+
+        let engBuildQueue = [];
+
+        function populateShipEngineeringSelectors() {
+            const catSelect = document.getElementById('eng-ship-category');
+            const bpSelect = document.getElementById('eng-ship-blueprint');
+            const expSelect = document.getElementById('eng-ship-exp');
+            if (!catSelect || !bpSelect || !expSelect) return;
+
+            const categories = Object.keys(SHIP_BLUEPRINTS_DB);
+            catSelect.innerHTML = categories.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
+
+            function syncShipBlueprints() {
+                const list = SHIP_BLUEPRINTS_DB[catSelect.value] || [];
+                bpSelect.innerHTML = list.map(b => `<option value="${escapeHtml(b.id)}">${escapeHtml(b.name)}</option>`).join('');
+                syncShipExperimentals();
+            }
+
+            function syncShipExperimentals() {
+                const list = SHIP_BLUEPRINTS_DB[catSelect.value] || [];
+                const bp = list.find(x => x.id === bpSelect.value) || list[0];
+                const exps = bp ? bp.experimentals : [];
+                expSelect.innerHTML = exps.map(ex => `<option value="${escapeHtml(ex.id)}">${escapeHtml(ex.name)}</option>`).join('');
+            }
+
+            catSelect.addEventListener('change', syncShipBlueprints);
+            bpSelect.addEventListener('change', syncShipExperimentals);
+            syncShipBlueprints();
+        }
+
+        function populateOdysseyEngineeringSelectors() {
+            const catSelect = document.getElementById('eng-ody-category');
+            const bpSelect = document.getElementById('eng-ody-blueprint');
+            if (!catSelect || !bpSelect) return;
+
+            function syncOdyBlueprints() {
+                const list = ODYSSEY_BLUEPRINTS_DB[catSelect.value] || [];
+                bpSelect.innerHTML = list.map(b => `<option value="${escapeHtml(b.id)}">${escapeHtml(b.name)}</option>`).join('');
+            }
+
+            catSelect.addEventListener('change', syncOdyBlueprints);
+            syncOdyBlueprints();
+        }
+
+        function computeAggregatedEngineeringMaterials() {
+            const map = new Map();
+            engBuildQueue.forEach(item => {
+                item.materials.forEach(m => {
+                    const key = `${m.cat}::${m.name}`;
+                    const prev = map.get(key) || { name: m.name, cat: m.cat, grade: m.grade || '', totalQty: 0 };
+                    prev.totalQty += m.qty;
+                    map.set(key, prev);
+                });
+            });
+            return Array.from(map.values());
+        }
+
+        function renderEngineeringCalculator() {
+            const buildListEl = document.getElementById('eng-build-list');
+            const buildCountEl = document.getElementById('eng-build-count');
+            const summaryEl = document.getElementById('eng-materials-summary');
+            if (!buildListEl || !summaryEl) return;
+
+            const totalModules = engBuildQueue.reduce((acc, x) => acc + (Number(x.moduleCount) || 1), 0);
+            if (buildCountEl) {
+                buildCountEl.textContent = `${engBuildQueue.length} VOCI (${totalModules} UNITÀ)`;
+            }
+
+            if (!engBuildQueue.length) {
+                buildListEl.innerHTML = `<div class="p-4 rounded bg-inaraBg/70 border border-inaraBorder text-center text-xs font-mono text-inaraMuted">Nessun modulo o equipaggiamento aggiunto. Configura un elemento a sinistra e clicca su Aggiungi.</div>`;
+                summaryEl.innerHTML = `<div class="p-6 rounded bg-inaraBg/70 border border-inaraBorder text-center text-xs font-mono text-inaraMuted">La lista dei materiali necessari apparirà qui non appena aggiungerai almeno un modulo nave, una tuta o un'arma.</div>`;
+                return;
+            }
+
+            buildListEl.innerHTML = engBuildQueue.map((item, idx) => `
+                <div class="p-3 rounded bg-inaraBg border border-inaraBorder flex items-center justify-between gap-3">
+                    <div class="space-y-0.5">
+                        <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-mono">
+                            <span class="px-2 py-0.5 rounded bg-uladOrangeDim border border-uladOrange/40 text-uladOrange font-bold">
+                                ×${item.moduleCount}
+                            </span>
+                            <span class="text-white font-semibold">${escapeHtml(item.title)}</span>
+                        </div>
+                        <div class="text-xs font-mono text-inaraMuted">${escapeHtml(item.subtitle)}</div>
+                    </div>
+                    <button type="button" data-remove-eng-item="${idx}" title="Rimuovi voce" class="p-1.5 text-inaraMuted hover:text-red-400 transition shrink-0">
+                        <i class="fa-solid fa-trash-can text-xs"></i>
+                    </button>
+                </div>
+            `).join('');
+
+            const aggregated = computeAggregatedEngineeringMaterials();
+            const catOrder = ['Raw', 'Manufactured', 'Encoded', 'Odyssey Goods', 'Odyssey Assets', 'Odyssey Data'];
+            const catLabels = {
+                'Raw': 'NAVE — RAW (Elementi Grezzi)',
+                'Manufactured': 'NAVE — MANUFACTURED (Componenti Manufatti)',
+                'Encoded': 'NAVE — ENCODED (Dati / Firmware)',
+                'Odyssey Goods': 'ODYSSEY — GOODS (Beni)',
+                'Odyssey Assets': 'ODYSSEY — ASSETS (Risorse)',
+                'Odyssey Data': 'ODYSSEY — DATA (Dati)'
+            };
+
+            const blocks = catOrder.map(cat => {
+                const items = aggregated
+                    .filter(m => m.cat === cat)
+                    .sort((a, b) => a.name.localeCompare(b.name));
+                if (!items.length) return '';
+
+                return `
+                    <div class="space-y-2">
+                        <div class="flex items-center justify-between text-xs font-mono border-b border-inaraBorder/80 pb-1.5">
+                            <span class="text-uladOrange font-semibold">${escapeHtml(catLabels[cat] || cat)}</span>
+                            <span class="text-inaraMuted">${items.length} tipi</span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            ${items.map(m => `
+                                <div class="px-3 py-2 rounded bg-inaraBg border border-inaraBorder flex items-center justify-between gap-2 text-xs font-mono">
+                                    <div class="truncate">
+                                        <span class="text-[10px] px-1.5 py-0.5 rounded bg-inaraPanel border border-inaraBorder text-inaraMuted mr-1.5">${escapeHtml(m.grade)}</span>
+                                        <span class="text-white">${escapeHtml(m.name)}</span>
+                                    </div>
+                                    <span class="font-bold text-uladAmber shrink-0">×${m.totalQty}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }).filter(Boolean);
+
+            summaryEl.innerHTML = blocks.join('');
+        }
+
+        document.querySelectorAll('.eng-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tab = btn.getAttribute('data-eng-tab');
+                document.querySelectorAll('.eng-tab-btn').forEach(b => {
+                    b.className = 'eng-tab-btn px-4 py-2 rounded bg-inaraPanel border border-inaraBorder text-inaraText hover:text-white font-hud text-xs tracking-wider uppercase transition flex items-center gap-2';
+                });
+                btn.className = 'eng-tab-btn px-4 py-2 rounded bg-uladOrange text-inaraBg font-hud font-bold text-xs tracking-wider uppercase transition flex items-center gap-2';
+
+                document.getElementById('eng-panel-ship')?.classList.toggle('hidden', tab !== 'SHIP');
+                document.getElementById('eng-panel-odyssey')?.classList.toggle('hidden', tab !== 'ODYSSEY');
+            });
+        });
+
+        document.getElementById('eng-add-ship-btn')?.addEventListener('click', () => {
+            const cat = document.getElementById('eng-ship-category').value;
+            const bpId = document.getElementById('eng-ship-blueprint').value;
+            const expId = document.getElementById('eng-ship-exp').value;
+            const fromG = Math.min(5, Math.max(1, Number(document.getElementById('eng-ship-from').value) || 1));
+            const toG = Math.min(5, Math.max(fromG, Number(document.getElementById('eng-ship-to').value) || 5));
+            const moduleCount = Math.min(32, Math.max(1, Math.floor(Number(document.getElementById('eng-ship-qty').value) || 1)));
+            const rollMode = document.getElementById('eng-ship-rolls').value || 'std';
+            const rollProfile = ENG_ROLL_PROFILES[rollMode] || ENG_ROLL_PROFILES.std;
+
+            const bp = (SHIP_BLUEPRINTS_DB[cat] || []).find(x => x.id === bpId);
+            if (!bp) return;
+            const exp = (bp.experimentals || []).find(x => x.id === expId) || { id: 'none', name: 'Nessun effetto sperimentale', mats: [] };
+
+            const computedMats = [];
+            for (let g = fromG; g <= toG; g++) {
+                const rolls = rollProfile[g] || 1;
+                const gradeRecipe = bp.grades[g] || [];
+                gradeRecipe.forEach(mat => {
+                    computedMats.push({
+                        name: mat.name,
+                        cat: mat.cat,
+                        grade: mat.grade,
+                        qty: mat.qty * rolls * moduleCount
+                    });
+                });
+            }
+
+            if (exp && Array.isArray(exp.mats)) {
+                exp.mats.forEach(mat => {
+                    computedMats.push({
+                        name: mat.name,
+                        cat: mat.cat,
+                        grade: mat.grade,
+                        qty: mat.qty * moduleCount
+                    });
+                });
+            }
+
+            engBuildQueue.push({
+                kind: 'SHIP',
+                moduleCount,
+                title: `${cat} — ${bp.name}`,
+                subtitle: `Grado G${fromG} → G${toG}${exp.id !== 'none' ? ` + ${exp.name}` : ''} (${moduleCount} modul${moduleCount > 1 ? 'i' : 'o'})`,
+                materials: computedMats
+            });
+
+            renderEngineeringCalculator();
+        });
+
+        document.getElementById('eng-add-ody-btn')?.addEventListener('click', () => {
+            const cat = document.getElementById('eng-ody-category').value;
+            const bpId = document.getElementById('eng-ody-blueprint').value;
+            const itemCount = Math.min(20, Math.max(1, Math.floor(Number(document.getElementById('eng-ody-qty').value) || 1)));
+
+            const bp = (ODYSSEY_BLUEPRINTS_DB[cat] || []).find(x => x.id === bpId);
+            if (!bp) return;
+
+            const computedMats = bp.mats.map(mat => ({
+                name: mat.name,
+                cat: mat.cat,
+                grade: mat.grade,
+                qty: mat.qty * itemCount
+            }));
+
+            engBuildQueue.push({
+                kind: 'ODYSSEY',
+                moduleCount: itemCount,
+                title: bp.name,
+                subtitle: `Equipaggiamento Odyssey ×${itemCount}`,
+                materials: computedMats
+            });
+
+            renderEngineeringCalculator();
+        });
+
+        document.getElementById('eng-build-list')?.addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-remove-eng-item]');
+            if (!btn) return;
+            const idx = Number(btn.getAttribute('data-remove-eng-item'));
+            if (!Number.isNaN(idx)) {
+                engBuildQueue.splice(idx, 1);
+                renderEngineeringCalculator();
+            }
+        });
+
+        document.getElementById('eng-reset-btn')?.addEventListener('click', () => {
+            engBuildQueue = [];
+            renderEngineeringCalculator();
+        });
+
+        document.getElementById('eng-copy-btn')?.addEventListener('click', async () => {
+            const aggregated = computeAggregatedEngineeringMaterials();
+            if (!aggregated.length) return;
+            const lines = [
+                '=== LISTA MATERIALI INGEGNERIA [ULAD] ===',
+                ...engBuildQueue.map(x => `• [×${x.moduleCount}] ${x.title} (${x.subtitle})`),
+                '',
+                '--- TOTALE MATERIALI ---',
+                ...aggregated
+                    .sort((a, b) => a.cat.localeCompare(b.cat) || a.name.localeCompare(b.name))
+                    .map(m => `- ${m.name} (${m.cat} ${m.grade}): ${m.totalQty}`)
+            ];
+            try {
+                await navigator.clipboard.writeText(lines.join('\n'));
+                const btn = document.getElementById('eng-copy-btn');
+                if (btn) {
+                    const orig = btn.innerHTML;
+                    btn.innerHTML = '<i class="fa-solid fa-check"></i> Copiato!';
+                    setTimeout(() => { btn.innerHTML = orig; }, 2000);
+                }
+            } catch (err) {
+                console.error('Errore copia appunti:', err);
+            }
+        });
+
+        populateShipEngineeringSelectors();
+        populateOdysseyEngineeringSelectors();
+        renderEngineeringCalculator();
 
         renderTools();
     </script>
