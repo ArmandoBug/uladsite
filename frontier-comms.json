@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-11-30T16:57:27Z",
+  "updatedAt": "2026-11-30T20:42:26Z",
   "items": [
+    {
+      "id": "dc-1577044797871497458",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-11-30",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HYZHeKLWwAEn-5r?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nSeason's Greetings, Commanders\\!\n \nWith the holiday season almost upon us once again, we wanted to celebrate this special time of year with you all\\.\n \nBetween the 1st of December and the 7th of January you'll be able to grab free gifts from our Gamestore\\. Make sure you check back regularly to ensure…",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2127466460599435355?s=20",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2127466460599435355?s=20",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1575478878439350337",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -432,25 +451,6 @@
         },
         {
           "url": "https://twitter.com/i/status/2077666914315186597",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1524739584594808863",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-07-09",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nThe Operations Update 3 is now live\\. This update addresses a number of issues, including Operations rewards and lost exploration data\\.\n\nPlease note that Missing Operations Rewards and on\\-Foot inventories will be returned at a later time\\.\n\nUpdate notes can",
-      "links": [
-        {
-          "url": "https://x.com/i/status/2075165749950222621",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/i/status/2075165749950222621",
           "label": "Apri post su X"
         }
       ]
