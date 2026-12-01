@@ -1,6 +1,35 @@
 {
-  "updatedAt": "2026-12-01T10:33:27Z",
+  "updatedAt": "2026-12-01T13:58:10Z",
   "items": [
+    {
+      "id": "dc-1577276697689194649",
+      "title": "Allegato:...",
+      "date": "2026-12-01",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "FRONTIER",
+      "image": "https://cdn.discordapp.com/attachments/538051084971802634/1577276581678944306/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2Yvby9mb3JjX2ZkZXZfdl9leHBsb3Jlcl9ueF8xMDEyLXRodW1iLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b0ff8c9&is=6b0ea749&hm=8fe33c9f746dfefaed2137431f94203df06c4f291e08b8188a2348102e28dc47&",
+      "summary": "Allegato: https://cdn.discordapp.com/attachments/538051084971802634/1577276581678944306/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2Yvby9mb3JjX2ZkZXZfdl9leHBsb3Jlcl9ueF8xMDEyLXRodW1iLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b0ff8c9&is=6b0ea749&hm=8fe33c9f746dfefaed2137431f94203df06c4f291e08b8188a2348102e28dc47&",
+      "links": []
+    },
+    {
+      "id": "dc-1577276334961594563",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-01",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://jf.x.com/images/media-preview/2127715000978420148",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nIt's time to open the first door of our Elite Dangerous Advent Calendar\\!\n\nHead to the Gamestore between now and 7th January to claim your festive reward\\!\n\nhttps://t.co/cnxlba7PRJ",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2127715000978420148?a=jCi7xhbgL8OkwfuGB4w&s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2127715000978420148?a=jCi7xhbgL8OkwfuGB4w&s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1577044797871497458",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -413,44 +442,6 @@
         },
         {
           "url": "https://twitter.com/i/status/2082828864972095584",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1527248534900838471",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-07-16",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nServer maintenance is now complete and you are able to once again log in\\. Thank you for your patience\\.",
-      "links": [
-        {
-          "url": "https://x.com/i/status/2077688054299431274",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/i/status/2077688054299431274",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1527230909340979283",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-07-16",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nWeekly maintenance will take slightly longer than usual this week as we work to ensure that the System Colonisation and Powerplay have time to update\\. \n\nWe estimate that the servers should once again be available at around 11am UTC\\.",
-      "links": [
-        {
-          "url": "https://x.com/i/status/2077666914315186597",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/i/status/2077666914315186597",
           "label": "Apri post su X"
         }
       ]
