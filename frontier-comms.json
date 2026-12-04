@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-04T14:59:39Z",
+  "updatedAt": "2026-12-04T16:54:41Z",
   "items": [
+    {
+      "id": "dc-1578426581112852607",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-04",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HYtBm6vXsAArJid?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nTake your first in\\-game look at the Copperhead, coming to Elite Dangerous alongside Law & Disorder on 9 December\\!\n\nBuilt for stealth, deception and versatility\\.\n\nhttps://t.co/ahddY46yan",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2128867393879294264?a=C8hYx4YXUyL__l2LFLI&s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2128867393879294264?a=C8hYx4YXUyL__l2LFLI&s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1578010786264121415",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -414,25 +433,6 @@
         },
         {
           "url": "https://twitter.com/EliteDangerous/status/2092916411106476189",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1541500558295310561",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-08-24",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "https://pbs.twimg.com/media/HQgNebCXUAAKiMo.jpg:large",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\n📰 A widespread review of current surface mining techniques has been sparked by recently published research\\.\n\n🔗 https://t.co/CZ7lL8QBU0",
-      "links": [
-        {
-          "url": "https://x.com/i/status/2091936863837737373",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/i/status/2091936863837737373",
           "label": "Apri post su X"
         }
       ]
