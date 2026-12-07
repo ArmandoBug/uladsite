@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-07T16:58:09Z",
+  "updatedAt": "2026-12-07T19:00:00Z",
   "items": [
+    {
+      "id": "dc-1579550471776108651",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-07",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HY85lMBXkAAK2wG.jpg",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nBuilt for Commanders operating on the edge of the law, the Copperhead combines stealth, deception, and versatility\\. Perfect for smugglers, pirates and outlaws looking to carve their own path across the galaxy\\.\n\nArriving on 9th December via ARX Early Access\\!",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2129984465854210102?a=mDaw7eLQmtm-KBFWPI8&s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2129984465854210102?a=mDaw7eLQmtm-KBFWPI8&s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1579473390379470940",
       "title": "Allegato:...",
@@ -405,25 +424,6 @@
         },
         {
           "url": "https://twitter.com/EliteDangerous/status/2095113952879325518",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1544660957920231559",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-09-02",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nThe Rhino SRV update is taking longer than anticipated and servers will not be back at the originally planned time\\.\n\nPlease keep an eye on our socials for further updates\\.",
-      "links": [
-        {
-          "url": "https://x.com/EliteDangerous/status/2095091287581937916",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/EliteDangerous/status/2095091287581937916",
           "label": "Apri post su X"
         }
       ]
