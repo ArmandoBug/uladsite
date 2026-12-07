@@ -1,6 +1,35 @@
 {
-  "updatedAt": "2026-12-07T11:06:27Z",
+  "updatedAt": "2026-12-07T13:04:08Z",
   "items": [
+    {
+      "id": "dc-1579473390379470940",
+      "title": "Allegato:...",
+      "date": "2026-12-07",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "FRONTIER",
+      "image": "https://cdn.discordapp.com/attachments/538051084971802634/1579473326454341702/image0.jpg?ex=6b17f6aa&is=6b16a52a&hm=8563400be73afc8bec4d24b2613a1e3c47117878c6023dc9339f6f09655d3a21&",
+      "summary": "Allegato: https://cdn.discordapp.com/attachments/538051084971802634/1579473326454341702/image0.jpg?ex=6b17f6aa&is=6b16a52a&hm=8563400be73afc8bec4d24b2613a1e3c47117878c6023dc9339f6f09655d3a21&",
+      "links": []
+    },
+    {
+      "id": "dc-1579472721270542369",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-07",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HY7qdbzXQAEoMyW?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nYour third free gift awaits you in the Elite Dangerous Gamestore, Available until 7th January\\.\n\nhttps://t.co/cnxlba7PRJ",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2129897468082999320?a=Qa5grcwkDjpgZwMXLiA&s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2129897468082999320?a=Qa5grcwkDjpgZwMXLiA&s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1578426581112852607",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -45,8 +74,8 @@
       "date": "2026-12-03",
       "author": "Elite Dangerous Italia #notizie-annunci",
       "tag": "FRONTIER",
-      "image": "https://cdn.discordapp.com/attachments/538051084971802634/1578010575210942495/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2YvZS9mZXN0aXZlX2VsaXRlX2p1bXBlcl8xMDgwLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b17419f&is=6b15f01f&hm=a797cb01b81af1c49f99fcd2d21c9f26feb1d5b6cb4fe37d2cede6d06f4c7c4d&",
-      "summary": "Allegato: https://cdn.discordapp.com/attachments/538051084971802634/1578010575210942495/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2YvZS9mZXN0aXZlX2VsaXRlX2p1bXBlcl8xMDgwLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b17419f&is=6b15f01f&hm=a797cb01b81af1c49f99fcd2d21c9f26feb1d5b6cb4fe37d2cede6d06f4c7c4d&",
+      "image": "https://cdn.discordapp.com/attachments/538051084971802634/1578010575210942495/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2YvZS9mZXN0aXZlX2VsaXRlX2p1bXBlcl8xMDgwLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b17ea5f&is=6b1698df&hm=3db7df283d6c09ede0255c606acd8d0a58e8ede7c18d712c1dd791ccc9e452e3&",
+      "summary": "Allegato: https://cdn.discordapp.com/attachments/538051084971802634/1578010575210942495/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2YvZS9mZXN0aXZlX2VsaXRlX2p1bXBlcl8xMDgwLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b17ea5f&is=6b1698df&hm=3db7df283d6c09ede0255c606acd8d0a58e8ede7c18d712c1dd791ccc9e452e3&",
       "links": []
     },
     {
@@ -395,44 +424,6 @@
         },
         {
           "url": "https://twitter.com/EliteDangerous/status/2095091287581937916",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1544393142277505024",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-09-01",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "https://pbs.twimg.com/media/HRJXljBXoAA-h58?format=webp&name=large",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nServers will be offline from 7am UTC on 2nd September in order to release our Rhino Update\\.\n\nWe estimate downtime to last around 3 hours\\.",
-      "links": [
-        {
-          "url": "https://x.com/EliteDangerous/status/2094833373956940064",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/EliteDangerous/status/2094833373956940064",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1542476431035072562",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-08-27",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "https://pbs.twimg.com/media/HQt23Z0XkAAXGsQ.jpg:large",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nIn this month's Elite Dangerous Dev Log:\n\n✅Discover the first in\\-game shots of the Rhino\n✅Your first details on Surface Mining\n✅And a sneak peek at the next Operation\n\nStep behind the scenes in this month's Elite Developer Log \\- Online Now\\!\n\nhttps://t.co/mDOF5J4lKb",
-      "links": [
-        {
-          "url": "https://x.com/EliteDangerous/status/2092916411106476189",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/EliteDangerous/status/2092916411106476189",
           "label": "Apri post su X"
         }
       ]
