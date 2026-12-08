@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-08T17:03:08Z",
+  "updatedAt": "2026-12-08T18:53:46Z",
   "items": [
+    {
+      "id": "dc-1579909253626462441",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-08",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HZCGOYSW4AAEsfI?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nServers will be offline from 07:00 UTC on Wednesday 9th December in preparation for the Law & Disorder Update\\.\n\nWe estimate servers will be offline for 7\\.5 hours\\. Thank you for your patience",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2130350208378601642?s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2130350208378601642?s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1579550471776108651",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -405,25 +424,6 @@
         },
         {
           "url": "https://twitter.com/EliteDangerous/status/2095451376444748091",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1544681204949852270",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-09-02",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "https://jf.x.com/images/media-preview/2095113952879325518",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nThe Rhino SRV Update is now live\\!\n\nBuilt for commanders who prefer extraction over exploration, this heavy\\-duty surface recon vehicle combines rugged performance with impressive mobility\\. \n\nUpdate notes: https://t.co/u0497JpTvd",
-      "links": [
-        {
-          "url": "https://x.com/EliteDangerous/status/2095113952879325518",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/EliteDangerous/status/2095113952879325518",
           "label": "Apri post su X"
         }
       ]
