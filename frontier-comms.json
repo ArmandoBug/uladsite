@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-09T07:37:03Z",
+  "updatedAt": "2026-12-09T09:48:59Z",
   "items": [
+    {
+      "id": "dc-1580133955271925822",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-09",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HZFDf-pW4AAPjK8?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nThe Elite Dangerous servers are now offline as we prepare for the Law & Disorder Update\\.\n\nWe estimate that they will be offline until around 14:30 UTC",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2130558319702016194?s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2130558319702016194?s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1579909253626462441",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -405,25 +424,6 @@
         },
         {
           "url": "https://twitter.com/EliteDangerous/status/2100963213210689881",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1545020933327032421",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-09-03",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nMaintenance has concluded and hotfix is now live to address some of the known issues from the Rhino Update\\.\n\nhttps://t.co/AVixF4Drnh",
-      "links": [
-        {
-          "url": "https://x.com/EliteDangerous/status/2095451376444748091",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/EliteDangerous/status/2095451376444748091",
           "label": "Apri post su X"
         }
       ]
