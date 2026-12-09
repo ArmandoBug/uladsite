@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-09T13:23:31Z",
+  "updatedAt": "2026-12-09T15:32:22Z",
   "items": [
+    {
+      "id": "dc-1580229581108154430",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-09",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HZGpPA8XYAAzSwc.jpg",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nIntercept traders, transport contraband and hunt criminals in the latest update for Elite Dangerous\\. \n\nLaw & Disorder is now live\\.\n\nhttps://t.co/UO6DGBT54x",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2130670180028063928?s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2130670180028063928?s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1580133955271925822",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -406,25 +425,6 @@
         {
           "url": "https://www.elitedangerous.com/news/september-2026-dev-log-law-disorder-first-details-anaconda-mk-ii-revealed",
           "label": "Leggi su Frontier"
-        }
-      ]
-    },
-    {
-      "id": "dc-1550532020755632141",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-09-18",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "https://pbs.twimg.com/media/HSge5G0XYAAgg1Z?format=webp&name=large",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\n👀 \n\nReveal coming soon\\!",
-      "links": [
-        {
-          "url": "https://x.com/EliteDangerous/status/2100963213210689881",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/EliteDangerous/status/2100963213210689881",
-          "label": "Apri post su X"
         }
       ]
     }
