@@ -1,12 +1,16 @@
 [
   {
-    "title": "Nessun Community Goal attivo al momento",
-    "status": "STANDBY",
+    "title": "Thrillseeker Summons \"˜Revvvolution Party\" to Kali System",
+    "status": "ONGOING",
     "systems": [
-      "Galassia"
+      "Kolmogorov City"
     ],
-    "description": "Al momento non risultano Community Goal attivi su Inara. Il controllo automatico riparte al prossimo ciclo.",
-    "rewards": "In attesa della prossima iniziativa galattica.",
-    "updatedAt": "2026-12-10T07:43:24Z"
+    "location": "Kolmogorov City |",
+    "objective": "Tobacco",
+    "progress": "Tier 0",
+    "end": "",
+    "description": "Obiettivo: Tobacco — Location: Kolmogorov City |. Obiettivo: Tobacco (Kolmogorov City |).",
+    "rewards": "Fasce Crediti: Top 10 CMDRs: Unknown | Top 10%: Unknown | Top 25%: Unknown | Top 50%: Unknown | Top 75%: Unknown | Top 100%: Unknown",
+    "updatedAt": "2026-12-10T11:41:51Z"
   }
 ]
