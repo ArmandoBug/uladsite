@@ -1,16 +1,12 @@
 [
   {
-    "title": "Thrillseeker Summons \"˜Revvvolution Party\" to Kali System",
-    "status": "ONGOING",
+    "title": "Nessun Community Goal attivo al momento",
+    "status": "STANDBY",
     "systems": [
-      "Kolmogorov City"
+      "Galassia"
     ],
-    "location": "Kolmogorov City |",
-    "objective": "Deliver",
-    "progress": "Tier 1/5",
-    "end": "",
-    "description": "Obiettivo: Deliver — Location: Kolmogorov City |. Obiettivo: Deliver (Kolmogorov City |).",
-    "rewards": "Fasce Crediti: Top 10 CMDRs: 180,000,000 Cr | Top 25%: 140,000,000 Cr | Top 50%: 100,000,000 Cr | Top 75%: 80,000,000 Cr | Top 100%: 30,000,000 Cr",
-    "updatedAt": "2026-12-14T20:14:30Z"
+    "description": "Al momento non risultano Community Goal attivi su Inara. Il controllo automatico riparte al prossimo ciclo.",
+    "rewards": "In attesa della prossima iniziativa galattica.",
+    "updatedAt": "2026-12-14T21:56:14Z"
   }
 ]
