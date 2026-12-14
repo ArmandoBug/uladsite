@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-14T17:29:09Z",
+  "updatedAt": "2026-12-14T19:16:46Z",
   "items": [
+    {
+      "id": "dc-1582109709916176394",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-14",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HZhS-1WWoAAO7wj?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nServers will be offline on Tuesday 15th December from 8am UTC in order to apply an Update\\.\n\nWe expect this downtime to last around 2 hours\\.",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2132545666048049449?s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2132545666048049449?s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1580935643842875405",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -421,16 +440,6 @@
           "label": "Guarda su YouTube"
         }
       ]
-    },
-    {
-      "id": "dc-1552625323403649164",
-      "title": "*\"Nel mondo oscuro, i Comandanti forgiano i propri percorsi. Law & Disorder si propone di...",
-      "date": "2026-09-24",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "FRONTIER",
-      "image": "",
-      "summary": "*\"Nel mondo oscuro, i Comandanti forgiano i propri percorsi. Law & Disorder si propone di rinnovare e rivisitare le aree di gioco esistenti per i Comandanti che operano su entrambi i lati della legge, rendendo il crimine un percorso più redditizio per guadagnare crediti, introducendo al contempo conseguenze più profonde, sistemi più chiari e un rapporto più dinamico tra fuorilegge e autorità.\n\nChe siate alla ricerca di un profitto attraverso la pirateria, il contrabbando di merci illegali in territorio ostile, la caccia a obiettivi di alto valore o semplicemente la protezione dei vostri interessi, Law & Disorder introduce nuovi modi per interagire con la galassia e con gli altri Comandanti.\"*",
-      "links": []
     }
   ]
 }
