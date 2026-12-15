@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-15T17:17:43Z",
+  "updatedAt": "2026-12-15T19:12:45Z",
   "items": [
+    {
+      "id": "dc-1582451877096980624",
+      "title": "FREE",
+      "date": "2026-12-15",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "FRONTIER",
+      "image": "https://cdn.discordapp.com/attachments/538051084971802634/1582451720330416148/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2Yvby9mb3JjX2ZkZXZfdl9zbWFsbGNvbWJhdDAxX254XzEwMTUtdGh1bWIuanBnIiwiZWRpdHMiOnsid2VicCI6eyJxdWFsaXR5Ijo4NX0sInRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6MTI4MCwiZml0IjoiY29udGFpbiJ9fX0.png?ex=6b22cc82&is=6b217b02&hm=e07295b67458ddbbdc9eefe7eacc14857a840def8b54725875ecedeb0e299f29&",
+      "summary": "FREE\n\nAllegato: https://cdn.discordapp.com/attachments/538051084971802634/1582451720330416148/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2Yvby9mb3JjX2ZkZXZfdl9zbWFsbGNvbWJhdDAxX254XzEwMTUtdGh1bWIuanBnIiwiZWRpdHMiOnsid2VicCI6eyJxdWFsaXR5Ijo4NX0sInRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6MTI4MCwiZml0IjoiY29udGFpbiJ9fX0.png?ex=6b22cc82&is=6b217b02&hm=e07295b67458ddbbdc9eefe7eacc14857a840def8b54725875ecedeb0e299f29&",
+      "links": []
+    },
     {
       "id": "dc-1582350325883600916",
       "title": "Elite Dangerous - 4.5.0.1 Update Notes - Elite Dangerous",
@@ -423,21 +433,6 @@
         {
           "url": "https://twitter.com/EliteDangerous/status/2112236595021496405",
           "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1560571645729701950",
-      "title": "Fonte anteprima: Skuregyon",
-      "date": "2026-10-16",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "WWW",
-      "image": "https://www.elitedangerousitalia.it/wp-content/uploads/2020/08/planet4.jpg",
-      "summary": "Fonte anteprima: Skuregyon\n\nLaw & Disorder: che cosa ci aspetta?\n\nScopri un nuovo mondo criminale in Law & Disorder Nel Dev Log del mese scorso, sono arrivati i primi dettagli su Law & Disorder, una delle principali rielaborazioni di funzionalità in arrivo su Elite Dangerous",
-      "links": [
-        {
-          "url": "https://www.elitedangerousitalia.it/2026/10/15/law-disorder-che-cosa-ci-aspetta/",
-          "label": "Apri link (www.elitedangerousitalia.it)"
         }
       ]
     }
