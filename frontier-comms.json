@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-15T09:54:43Z",
+  "updatedAt": "2026-12-15T11:33:14Z",
   "items": [
+    {
+      "id": "dc-1582350325883600916",
+      "title": "Elite Dangerous - 4.5.0.1 Update Notes - Elite Dangerous",
+      "date": "2026-12-15",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "FRONTIER",
+      "image": "https://cms-cdn.zaonce.net/2020-12/elite-update-1920x1080.jpg",
+      "summary": "Elite Dangerous - 4.5.0.1 Update Notes - Elite Dangerous\n\nGreetings Commanders, The Law & Disorder Update 1 is now live and addresses the following issues.",
+      "links": [
+        {
+          "url": "https://www.elitedangerous.com/news/updates/4-5-0-1",
+          "label": "Leggi su Frontier"
+        }
+      ]
+    },
     {
       "id": "dc-1582317842290843710",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -207,8 +222,8 @@
       "date": "2026-12-03",
       "author": "Elite Dangerous Italia #notizie-annunci",
       "tag": "FRONTIER",
-      "image": "https://cdn.discordapp.com/attachments/538051084971802634/1578010575210942495/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2YvZS9mZXN0aXZlX2VsaXRlX2p1bXBlcl8xMDgwLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b21cd9f&is=6b207c1f&hm=d021646c1f49f2e4425a1d270719b6964b55b794e04324ad282252c118456778&",
-      "summary": "Allegato: https://cdn.discordapp.com/attachments/538051084971802634/1578010575210942495/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2YvZS9mZXN0aXZlX2VsaXRlX2p1bXBlcl8xMDgwLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b21cd9f&is=6b207c1f&hm=d021646c1f49f2e4425a1d270719b6964b55b794e04324ad282252c118456778&",
+      "image": "https://cdn.discordapp.com/attachments/538051084971802634/1578010575210942495/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2YvZS9mZXN0aXZlX2VsaXRlX2p1bXBlcl8xMDgwLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b22765f&is=6b2124df&hm=e9ae867723f767ee280a4138c5d0385ebcd8e283b9e0a984c8c235f0771ae84e&",
+      "summary": "Allegato: https://cdn.discordapp.com/attachments/538051084971802634/1578010575210942495/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2YvZS9mZXN0aXZlX2VsaXRlX2p1bXBlcl8xMDgwLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b22765f&is=6b2124df&hm=e9ae867723f767ee280a4138c5d0385ebcd8e283b9e0a984c8c235f0771ae84e&",
       "links": []
     },
     {
@@ -217,8 +232,8 @@
       "date": "2026-12-01",
       "author": "Elite Dangerous Italia #notizie-annunci",
       "tag": "FRONTIER",
-      "image": "https://cdn.discordapp.com/attachments/538051084971802634/1577276581678944306/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2Yvby9mb3JjX2ZkZXZfdl9leHBsb3Jlcl9ueF8xMDEyLXRodW1iLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b21c509&is=6b207389&hm=3917e2a60b0a4736b9b262abbe9797b3e12e1fdaaec4fca72aeaafbd25409758&",
-      "summary": "Allegato: https://cdn.discordapp.com/attachments/538051084971802634/1577276581678944306/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2Yvby9mb3JjX2ZkZXZfdl9leHBsb3Jlcl9ueF8xMDEyLXRodW1iLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b21c509&is=6b207389&hm=3917e2a60b0a4736b9b262abbe9797b3e12e1fdaaec4fca72aeaafbd25409758&",
+      "image": "https://cdn.discordapp.com/attachments/538051084971802634/1577276581678944306/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2Yvby9mb3JjX2ZkZXZfdl9leHBsb3Jlcl9ueF8xMDEyLXRodW1iLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b226dc9&is=6b211c49&hm=2a96b50b549273a407a730037b9846add25c1058db107cb8e451f6f125f371f1&",
+      "summary": "Allegato: https://cdn.discordapp.com/attachments/538051084971802634/1577276581678944306/eyJidWNrZXQiOiJmcm9udGllci1zdG9yZS1tZWRpYS1zeW5jLXByb2R1Y3Rpb24iLCJrZXkiOiJwcm9kdWN0L2Yvby9mb3JjX2ZkZXZfdl9leHBsb3Jlcl9ueF8xMDEyLXRodW1iLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjEyODAsImZpdCI6ImNvbnRhaW4ifX19.png?ex=6b226dc9&is=6b211c49&hm=2a96b50b549273a407a730037b9846add25c1058db107cb8e451f6f125f371f1&",
       "links": []
     },
     {
@@ -423,21 +438,6 @@
         {
           "url": "https://www.elitedangerousitalia.it/2026/10/15/law-disorder-che-cosa-ci-aspetta/",
           "label": "Apri link (www.elitedangerousitalia.it)"
-        }
-      ]
-    },
-    {
-      "id": "dc-1559959237453418627",
-      "title": "Elite Dangerous: October Dev Log 2026 | Law & Disorder - News - Eli...",
-      "date": "2026-10-14",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "FRONTIER",
-      "image": "https://cms-cdn.zaonce.net/2026-10/ed_anaconda_mkii_dev_log_screenshot_v1.jpg",
-      "summary": "Elite Dangerous: October Dev Log 2026 | Law & Disorder - News - Eli...\n\nGreetings Commanders Welcome to October's Dev Log. This month we're digging into some of the key changes to Crime with the Law & Disorder Update, with a fir...",
-      "links": [
-        {
-          "url": "https://www.elitedangerous.com/news/elite-dangerous-october-dev-log-2026-law-disorder",
-          "label": "Leggi su Frontier"
         }
       ]
     }
