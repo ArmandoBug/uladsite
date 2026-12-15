@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-15T07:42:35Z",
+  "updatedAt": "2026-12-15T09:54:43Z",
   "items": [
+    {
+      "id": "dc-1582317842290843710",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-15",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HZkLAFDXkAAakUv?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nServers are now offline in order to apply an Update\\.\n\nWe expect this downtime to last around 2 hours\\.",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2132747997452599649?s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2132747997452599649?s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1582109709916176394",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -419,25 +438,6 @@
         {
           "url": "https://www.elitedangerous.com/news/elite-dangerous-october-dev-log-2026-law-disorder",
           "label": "Leggi su Frontier"
-        }
-      ]
-    },
-    {
-      "id": "dc-1558121782316245129",
-      "title": "Nuova funzionalità in arrivo per le Fleet Carrier",
-      "date": "2026-10-09",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "YOUTUBE",
-      "image": "https://i.ytimg.com/vi/o9FLP7GAn9c/maxresdefault.jpg",
-      "summary": "Nuova funzionalità in arrivo per le Fleet Carrier\n\nFonte anteprima: Galnet News Digest\n\nJump Satellites and Superjump FSDs (Elite Dangerous)\n\n8 Oct 3312: Brewer Corporation is planning to introduce new navigational aids for Fleet Carriers. And they're offering the best possible Frame Shift Drives as a reward to Commanders willing to assist.\nBrewer Corporation has issued a call for assistance to aid in the manufacturing of what it calls 'jump satellites'. Pilots have been asked to supp...",
-      "links": [
-        {
-          "url": "https://youtu.be/o9FLP7GAn9c?is=w9fhQ9X6gfa0soFS",
-          "label": "Guarda su YouTube"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=o9FLP7GAn9c",
-          "label": "Guarda su YouTube"
         }
       ]
     }
