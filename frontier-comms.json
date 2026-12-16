@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-16T12:44:00Z",
+  "updatedAt": "2026-12-16T14:44:28Z",
   "items": [
+    {
+      "id": "dc-1582767746591227995",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-16",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HZqsQWEXgAAokT_?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nIt's time to claim your next free gift from our Advent Calendar\\! \n\nThe Panther Clipper Mk II Courier Blue Paintjob awaits you\n\nhttps://t.co/cnxlba7PRJ",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2133206772458418639?s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2133206772458418639?s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1582451877096980624",
       "title": "FREE",
@@ -413,25 +432,6 @@
         },
         {
           "url": "https://twitter.com/EliteDangerous/status/2112508989762117773",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1561815377774772269",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-10-19",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "https://pbs.twimg.com/media/HVAr_UjXYAAPShS?format=webp&name=large",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nGreetings Commanders,\n\nServers will be offline from 7am UTC on Tuesday 20th October in order to release the Anaconda MK II Update\\.\n\nwe expect downtime to last approximately 5 hours\\.",
-      "links": [
-        {
-          "url": "https://x.com/EliteDangerous/status/2112236595021496405",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/EliteDangerous/status/2112236595021496405",
           "label": "Apri post su X"
         }
       ]
