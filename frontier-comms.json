@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-16T18:35:33Z",
+  "updatedAt": "2026-12-16T20:32:47Z",
   "items": [
+    {
+      "id": "dc-1582829918184677599",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-16",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HZrdAsuXgAAh4LF?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nElite Dangerous launched 12 years ago today\\!\n\nHappy Anniversary to all of our players, we'd love to hear your favourite memory of the game\\.",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2133260383997636818?s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2133260383997636818?s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1582767746591227995",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -413,25 +432,6 @@
         },
         {
           "url": "https://twitter.com/EliteDangerous/status/2112900372801183968",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1562068169030500374",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-10-20",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "https://jf.x.com/images/media-preview/2112508989762117773",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nFaulcon DeLacy’s legend reborn, the Anaconda MK II is now available in Elite Dangerous via ARX Early Access\\! \n\nA modern evolution of one of the galaxy’s most iconic vessels, the Anaconda MK II retains the power, versatility and commanding presence that made the original a favourite among so many Co…",
-      "links": [
-        {
-          "url": "https://x.com/EliteDangerous/status/2112508989762117773",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/EliteDangerous/status/2112508989762117773",
           "label": "Apri post su X"
         }
       ]
