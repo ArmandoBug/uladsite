@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-17T12:40:01Z",
+  "updatedAt": "2026-12-17T14:41:28Z",
   "items": [
+    {
+      "id": "dc-1583109204741197926",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-17",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HZvfwWVXwAM3fOM?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nThank you for your patience,\n\nThe servers are once again available and update notes can be found at: https://t.co/eIIIdGl5H8",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2133544874221703444?s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2133544874221703444?s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1583089818680696973",
       "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
@@ -413,25 +432,6 @@
         },
         {
           "url": "https://twitter.com/EliteDangerous/status/2113604668278346076",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1562463515892125869",
-      "title": "Fonte anteprima: Frontier (@frontierdev)",
-      "date": "2026-10-21",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "https://pbs.twimg.com/card_img/2112542449461530624/8u8d4U9F?format=webp&name=medium",
-      "summary": "Fonte anteprima: Frontier (@frontierdev)\n\nIn response to guidance issued by the UK's National Cyber Security Centre earlier today, At 3pm BST Frontier will be issuing an immediate update to all games in order to ensure security within our systems\\. Frontier is taking a cautious approach to minimise disruption whilst maximising security, whi…",
-      "links": [
-        {
-          "url": "https://x.com/frontierdev/status/2112903205881319593",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/frontierdev/status/2112903205881319593",
           "label": "Apri post su X"
         }
       ]
