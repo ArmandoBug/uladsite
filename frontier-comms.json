@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-18T18:37:15Z",
+  "updatedAt": "2026-12-18T20:28:34Z",
   "items": [
+    {
+      "id": "dc-1583554058453524525",
+      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
+      "date": "2026-12-18",
+      "author": "Elite Dangerous Italia #notizie-annunci",
+      "tag": "X / FRONTIER",
+      "image": "https://pbs.twimg.com/media/HZ12mCIWIAAHZ5o?format=webp&name=large",
+      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nWhat's behind door number 10?\n\nTime to find out\\!\n\nhttps://t.co/cnxlba7PRJ",
+      "links": [
+        {
+          "url": "https://x.com/EliteDangerous/status/2133992198966215114?s=33",
+          "label": "Apri post su X"
+        },
+        {
+          "url": "https://twitter.com/EliteDangerous/status/2133992198966215114?s=33",
+          "label": "Apri post su X"
+        }
+      ]
+    },
     {
       "id": "dc-1583475865398935595",
       "title": "Allegato:...",
@@ -400,25 +419,6 @@
         },
         {
           "url": "https://twitter.com/EliteDangerous/status/2127466460599435355?s=20",
-          "label": "Apri post su X"
-        }
-      ]
-    },
-    {
-      "id": "dc-1575478878439350337",
-      "title": "Fonte anteprima: Elite Dangerous (@EliteDangerous)",
-      "date": "2026-11-26",
-      "author": "Elite Dangerous Italia #notizie-annunci",
-      "tag": "X / FRONTIER",
-      "image": "https://pbs.twimg.com/media/HYC_Z8RWIAAFfkQ?format=webp&name=large",
-      "summary": "Fonte anteprima: Elite Dangerous (@EliteDangerous)\n\nIn this month's Elite Dangerous Dev Log:\n\n✅ Your first visuals of Law & Disorder, the next major update coming to Elite Dangerous\n✅ Discover the Copperhead, a ship with cargo discretion in mind\n\nStep behind the scenes in this month's Elite Developer Log \\- Online Now\\!\n\nhttps://t.co/cED0xn6eGy",
-      "links": [
-        {
-          "url": "https://x.com/EliteDangerous/status/2125909479933829534?a=hjPxE7QeZZUOfDj9FNM&s=33",
-          "label": "Apri post su X"
-        },
-        {
-          "url": "https://twitter.com/EliteDangerous/status/2125909479933829534?a=hjPxE7QeZZUOfDj9FNM&s=33",
           "label": "Apri post su X"
         }
       ]
